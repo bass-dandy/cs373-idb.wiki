@@ -1,0 +1,1 @@
+Solving the problem of having to use different websites to get all the information about your favorite artist or band. 
