@@ -13,8 +13,8 @@
 * Major responsibilities: 
 
 ###Kaelen Haag
-* EID:
-* EMAIL:
+* EID: kjh2225
+* EMAIL: kaelenhaag@gmail.com
 * Bio: Graduates this December. Loves all types of music except for Modern Country 
 * Major responsibilities: API and Backend 
 
