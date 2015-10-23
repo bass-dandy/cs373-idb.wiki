@@ -21,13 +21,17 @@ Visit our website us at [downing.club](downing.club)
 * Major responsibilities: API and Backend 
 
 ###Cesar Rios
-* EID:
+* EID: 
 * EMAIL:
-* Bio:
-* Major responsibilities: 
+* Bio: Music is my favorite sports and I love coding.
+* Major responsibilities: Backend and API
 
 ###Michael Tsang
 * EID: met2224
 * EMAIL: metsang@utexas.edu
 * Bio: Wants to contribute to the aerospace industry. Likes to play video games on his spare time. 
 * Major responsibilities: Documentation, reporting, frontend and backend 
+
+##Stats
+Total issues: 26
+Unit tests: 21
