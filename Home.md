@@ -9,8 +9,8 @@
 ###Christian Dinh
 * EID:
 * EMAIL:
-* Bio: Wants to get a job in web developing and enjoys all types of music.
-* Major responsibilities: Frontend.
+* Bio:
+* Major responsibilities: 
 
 ###Kaelen Haag
 * EID:
