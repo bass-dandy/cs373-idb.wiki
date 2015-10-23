@@ -22,7 +22,7 @@ Visit our website us at [downing.club](downing.club)
 
 ###Cesar Rios
 * EID: 
-* EMAIL:
+* EMAIL: rios_cesar@utexas.edu
 * Bio: Music is my favorite sports and I love coding.
 * Major responsibilities: Backend and API
 
