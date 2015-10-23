@@ -4,5 +4,5 @@ People would be attracted to our website because by searching up specific artist
 
 In addition to song information, there is also data about an artist's awards, labels, concerts and shows/movies the artist was in. The awards page contains simple information about the year the artist was given the award and the name of the award. People can also find information about the label that the artist is currently signed with. This data includes the name of the record label and a biography about the company. Another things that can be found are any concerts that an artist has performed. This includes the name, date, and location they were performed. There would also be a list of the shows or movies that the artist was in and a synopsis of the show or movie.
 
-This database will be useful for anyone that has a target artist in mind, and that person is looking further for information about that artist.
+Music Mecca will be useful for anyone that has a target artist in mind, and that person is looking further for information about that artist.
 
