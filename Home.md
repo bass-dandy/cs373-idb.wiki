@@ -21,7 +21,7 @@ Visit our website us at [downing.club](downing.club)
 * Major responsibilities: API and Backend 
 
 ###Cesar Rios
-* EID: 
+* EID: cr34229
 * EMAIL: rios_cesar@utexas.edu
 * Bio: Music is my favorite sports and I love coding.
 * Major responsibilities: Backend and API
