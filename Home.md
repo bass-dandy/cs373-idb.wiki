@@ -1,8 +1,8 @@
 #Welcome to the Music Mecca wiki!
 ##Meet the Mutants!
 ###Kevin Chi
-* EID:
-* EMAIL:
+* EID: hc22263
+* EMAIL: haoc92@utexas.edu
 * Bio: Wants to get a job in web developing and enjoys all types of music.
 * Major responsibilities: Frontend.
 
