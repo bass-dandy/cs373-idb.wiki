@@ -33,5 +33,5 @@ Visit our website us at [downing.club](downing.club)
 * Major responsibilities: Documentation, reporting, frontend and backend 
 
 ##Stats
-Total issues: 26
-Unit tests: 21
+* Total issues: 26
+* Unit tests: 21
