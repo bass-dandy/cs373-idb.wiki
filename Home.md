@@ -23,7 +23,7 @@ Visit our website us at [downing.club](downing.club)
 ###Cesar Rios
 * EID: cr34229
 * EMAIL: rios_cesar@utexas.edu
-* Bio: I like long strolls down the beach, looking at the moon and stars, boxing with my brother. 
+* Bio: Likes long strolls down the beach, looking at the moon and stars, boxing with my brother. 
 * Major responsibilities: Backend and API
 
 ###Michael Tsang
