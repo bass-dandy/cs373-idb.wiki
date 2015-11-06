@@ -20,6 +20,7 @@ The main purpose of one-time binding expression is to provide a way to create a 
 CSS animations make it possible to animate transitions from one CSS style configuration to another. Animations consist of two components, a style describing the CSS animation and a set of keyframes that indicate the start and end states of the animation's style, as well as possible intermediate waypoints.
 
 There are three key advantages to CSS animations over traditional script-driven animation techniques:
+
 1. They're easy to use for simple animations; you can create them without even having to know JavaScript.
 
 2. The animations run well, even under moderate system load. Simple animations can often perform poorly in JavaScript (unless they're well made). The rendering engine can use frame-skipping and other techniques to keep the performance as smooth as possible.
