@@ -5,7 +5,7 @@
 * [Setting Up](https://github.com/naughtyfiddle/cs373-idb/wiki/Setting-Up)
 * [Design](https://github.com/naughtyfiddle/cs373-idb/wiki/Design)
     * [Model Design](https://github.com/naughtyfiddle/cs373-idb/wiki/Design#model-design)
-    * [API Design](https://github.com/naughtyfiddle/cs373-idb/wiki/Design#api-design)
+* [API](https://github.com/naughtyfiddle/cs373-idb/wiki/API)
 * [Database](https://github.com/naughtyfiddle/cs373-idb/wiki/Database)
 * [Front End](https://github.com/naughtyfiddle/cs373-idb/wiki/Front-End)
     * [Parallax Scrolling](https://github.com/naughtyfiddle/cs373-idb/wiki/Front-End#parallax-scrolling)
