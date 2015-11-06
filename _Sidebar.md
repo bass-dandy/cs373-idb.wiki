@@ -1,6 +1,7 @@
 * [Home](https://github.com/naughtyfiddle/cs373-idb/wiki)
     * [Meet the Mutants](https://github.com/naughtyfiddle/cs373-idb/wiki#meet-the-mutants)
 * [Introduction](https://github.com/naughtyfiddle/cs373-idb/wiki/Introduction)
+    * [Use Cases](https://github.com/naughtyfiddle/cs373-idb/wiki/Introduction#use-cases)
 * [Setting Up](https://github.com/naughtyfiddle/cs373-idb/wiki/Setting-Up)
 * [Design](https://github.com/naughtyfiddle/cs373-idb/wiki/Design)
     * [Model Design](https://github.com/naughtyfiddle/cs373-idb/wiki/Design#model-design)
