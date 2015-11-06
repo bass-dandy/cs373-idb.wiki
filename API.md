@@ -1,36 +1,36 @@
 #API
 Currently, the following API endpoints are being used:
 * /artists/
-* /artists/<int:id>
-* /artists/<string:artistName>
-* /songs/<int:id>
-* /songs/<string:songName>
-* /awards/<id>
-* /concerts/<id>
-* /labels/<int:id>
-* /labels/<string:labelName>
-* /releases/<int:id>
-* /releases/<string:releaseName>
+* /artists/{int:id}
+* /artists/{string:artistName}
+* /songs/{int:id}
+* /songs/{string:songName}
+* /awards/{id}
+* /concerts/{id}
+* /labels/{int:id}
+* /labels/{string:labelName}
+* /releases/{int:id}
+* /releases/{string:releaseName}
 
 ###/artists/
 Explain
-###/artists/<int:id>
+###/artists/{int:id}
 Explain
-###/artists/<string:artistName>
+###/artists/{string:artistName}
 Explain
-###/songs/<int:id>
+###/songs/{int:id}
 Explain
-###/songs/<string:songName>
+###/songs/{string:songName}
 Explain
-###/awards/<id>
+###/awards/{id}
 Explain
-###/concerts/<id>
+###/concerts/{id}
 Explain
-###/labels/<int:id>
+###/labels/{int:id}
 Explain
-###/labels/<string:labelName>
+###/labels/{string:labelName}
 Explain
-###/releases/<int:id>
+###/releases/{int:id}
 Explain
-###/releases/<string:releaseName>
+###/releases/{string:releaseName}
 Explain
