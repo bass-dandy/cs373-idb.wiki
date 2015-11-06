@@ -43,8 +43,9 @@ def test_label_not_available(self):
 
 We felt like these were enough to test for because we plan on getting from the database rather frequently so making sure our database is giving us correct data on a query is essential. These tests also show that adding is working successfully which is another plus.
 
-## Future Testing
+## Phase 2 Testing:
 
+## Future Testing
 For future testing, we plan on testing more functionalities of the databases. The main focus, however, will be testing our designed API calls. This testing will be slightly similar to the phase one testing but will be different in how we get out data. We will need to do the API calls ourselves which return a JSON object that we can easily parse using the Python JSON libraries. Once we have this object parsed into a more readable format we will test in a similar way as we did for our models (ie comparing fields and making sure it is what we expect.
 
 With proper testing our website will be the very best with hopefully zero bugs! We hope to achieve the best possible testing standards!
