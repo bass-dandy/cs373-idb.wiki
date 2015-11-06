@@ -13,7 +13,7 @@ A single-page application (SPA) is a web application or web site that fits on a 
 ##Media Queries
 A media query consists of a media type and at least one expression that limits the style sheets' scope by using media features, such as width, height, and color. Media queries, added in CSS3, let the presentation of content be tailored to a specific range of output devices without having to change the content itself.
 
-##One Time Binding
+##One-Time Binding
 The main purpose of one-time binding expression is to provide a way to create a binding that gets deregistered and frees up resources once the binding is stabilized. Reducing the number of expressions being watched makes the digest loop faster and allows more information to be displayed at the same time.
 
 ##Using CSS for Animations
