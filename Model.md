@@ -20,7 +20,7 @@ There are several one-to-many relationships that can be seen in the diagram.
 
 * Label to Artist: This relationship is one-to-many because a record label can be a giant company that works with many different artists, while an artist is obligated to work for a single record label due to their contract.
 
-###Artist Model
+##Artist Model
 | Attribute | Type | Description |
 |:-----|:------|:-----|
 | id | Integer | Artist id |
@@ -32,7 +32,7 @@ There are several one-to-many relationships that can be seen in the diagram.
 | spotify_url | String | Where data came from |
 | uri | String |  |
 
-###Label Model
+##Label Model
 | Attribute | Type | Description |
 |:-----|:------|:-----|
 | id | Integer | Label id |
@@ -41,7 +41,7 @@ There are several one-to-many relationships that can be seen in the diagram.
 | uri | String |  |
 | photo | String | Location of an image of the label |
 
-###Concert Model
+##Concert Model
 | Attribute | Type | Description |
 |:-----|:------|:-----|
 | id | Integer | Concert id |
@@ -50,7 +50,7 @@ There are several one-to-many relationships that can be seen in the diagram.
 | date | Date | Date concert was performed |
 | uri | String |  |
 
-###Release Model
+##Release Model
 | Attribute | Type | Description |
 |:-----|:------|:-----|
 | id | Integer | Release id |
@@ -63,7 +63,7 @@ There are several one-to-many relationships that can be seen in the diagram.
 | uri | String | |
 | type | String |  |
 
-###Award Model
+##Award Model
 | Attribute | Type | Description |
 |:-----|:------|:-----|
 | id | Integer | Award id |
@@ -71,7 +71,7 @@ There are several one-to-many relationships that can be seen in the diagram.
 | name | String | Award name |
 | uri | String |  |
 
-###Song Model
+##Song Model
 | Attribute | Type | Description |
 |:-----|:------|:-----|
 | id | Integer | Artist id |
