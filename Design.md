@@ -3,7 +3,7 @@
 ##Model Design
 
 There are three main models that we started with: Labels, Artists, Releases. We decided to expand that out a little further to really become a mecca for music. As of now our models our Labels, Artists, Releases, Songs, Videos, Awards, and Concerts.
-![](http://i.imgur.com/PoHa4As.jpg)
+![](http://yuml.me/diagram/scruffy/class/%5BArtist%5D,%20%5BLabel%5D,%20%5BConcert%5D,%20%5BRelease%5D,%20%5BAward%5D,%20%5BSong%5D,%20%5BArtist%5D++-0..*%5BLabel%5D,%20%5BArtist%5D%3C1..*-0..*%3E%5BConcert%5D,%20%5BArtist%5D%3C1..*-0..*%3E%5BRelease%5D,%20%5BArtist%5D%3C1..*-0..*.%5BAward%5D,%20%5BRelease%5D%3C1..*-0..*%5BSong%5D.png)
 
 While everything is subject to change we expect our models to be pretty resistant to change after phase one.
 
