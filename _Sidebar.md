@@ -26,4 +26,5 @@
 * [Media](https://github.com/naughtyfiddle/cs373-idb/wiki/Media)
 * [Tests](https://github.com/naughtyfiddle/cs373-idb/wiki/Tests)
     * [Phase 1 Testing](https://github.com/naughtyfiddle/cs373-idb/wiki/Tests#phase-1-testing)
+    * [Phase 2 Testing](https://github.com/naughtyfiddle/cs373-idb/wiki/Tests#phase-2-testing)
     * [Future Testing](https://github.com/naughtyfiddle/cs373-idb/wiki/Tests#future-testing)
