@@ -11,6 +11,7 @@ Currently, the following API endpoints are being used:
 * /labels/<string:labelName>
 * /releases/<int:id>
 * /releases/<string:releaseName>
+
 ###/artists/
 Explain
 ###/artists/<int:id>
