@@ -20,3 +20,66 @@ There are several one-to-many relationships that can be seen in the diagram.
 
 * Label to Artist: This relationship is one-to-many because a record label can be a giant company that works with many different artists, while an artist is obligated to work for a single record label due to their contract.
 
+###Artist Model
+| Attribute | Type | Description |
+|:-----|:------|:-----|
+| id | Integer | Artist id |
+| name | String | Artist name |
+| bio | String | Biography about artist |
+| large_image | String | Location of an associated large image |
+| medium_image | String | Location of an associated medium image |
+| small_image | String | Location of an associated small image |
+| spotify_url | String | Where data came from |
+| uri | String |  |
+
+###Label Model
+| Attribute | Type | Description |
+|:-----|:------|:-----|
+| id | Integer | Label id |
+| name | String | Label name |
+| bio | String | Biography about  |
+| uri | String |  |
+| photo | String | Location of an image of the label |
+
+###Concert Model
+| Attribute | Type | Description |
+|:-----|:------|:-----|
+| id | Integer | Concert id |
+| location | String | Venue of concert |
+| name | String | Concert name |
+| date | Date | Date concert was performed |
+| uri | String |  |
+
+###Release Model
+| Attribute | Type | Description |
+|:-----|:------|:-----|
+| id | Integer | Release id |
+| year | String | Year of release |
+| name | String | Release name |
+| large_image | String | Location of an associated large image |
+| medium_image | String | Location of an associated medium image |
+| small_image | String | Location of an associated small image |
+| spotify_url | String | Where data came from |
+| uri | String | |
+| type | String |  |
+
+###Award Model
+| Attribute | Type | Description |
+|:-----|:------|:-----|
+| id | Integer | Award id |
+| year | String | Year award was given |
+| name | String | Award name |
+| uri | String |  |
+
+###Song Model
+| Attribute | Type | Description |
+|:-----|:------|:-----|
+| id | Integer | Artist id |
+| lyrics | String | Lyrics of song |
+| name | String | Artist name |
+| disk_number | Integer | Disk number that song is on |
+| track_number | Integer | Position of song on a track |
+| Duration | Integer | Duration of song |
+| preview_url | String | Location of sound bite |
+| spotify_url | String | Where data came from |
+| uri | String |  |
