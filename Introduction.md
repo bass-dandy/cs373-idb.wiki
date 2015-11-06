@@ -1,3 +1,4 @@
+#Introduction
 At the moment, there are a couple websites that are dedicated for searching up artists. However, depending on the information one is looking for, the experience for the user could be quite stressful. The user may not be able to find the information they are looking for on one site and have to go search for another site for the information. Due to this stress, we have decided to make our website, Music Mecca, in order to create a positive experience that current websites could not cater to. Our database will be using artists as the focal point of all the data, and from there, we would branch off into separate categories like songs, releases, videos, awards, concerts, and labels.
 
 People would be attracted to our website because by searching up specific artists, one can identify any songs that that artist has released; in addition, one can look at any releases from that artist, which has data on what year a song was released, and find songs in that fashion. The song pages also come with a sound file that can be listened to, as well as lyrics that users can follow along to. Each song also has a music video that is associated with it that can also be found by going to the artist's videos page. One can also find related videos when searching up artists, so any sort of music videos. 
@@ -6,3 +7,4 @@ In addition to song information, there is also data about an artist's awards, la
 
 Music Mecca will be useful for anyone that has a target artist in mind, and that person is looking further for information about that artist.
 
+##Use Cases
