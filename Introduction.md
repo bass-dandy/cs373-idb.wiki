@@ -8,3 +8,4 @@ In addition to song information, there is also data about an artist's awards, la
 Music Mecca will be useful for anyone that has a target artist in mind, and that person is looking further for information about that artist.
 
 ##Use Cases
+The purpose of this website is to display a structured representation of artists and all of their information together in one place. As such, Music Mecca is able to aid users in music research pertaining to information about a specific artist they are looking for. Users will be able to do their research by searching for artists, releases, songs, awards, concerts, or labels. Since all the information is all interconnected and related, they can discover new information by clicking on related attributes.
