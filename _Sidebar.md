@@ -32,3 +32,6 @@
     * [Phase 1 Testing](https://github.com/naughtyfiddle/cs373-idb/wiki/Tests#phase-1-testing)
     * [Phase 2 Testing](https://github.com/naughtyfiddle/cs373-idb/wiki/Tests#phase-2-testing)
     * [Future Testing](https://github.com/naughtyfiddle/cs373-idb/wiki/Tests#future-testing)
+* [Critiques](https://github.com/naughtyfiddle/cs373-idb/wiki/Critiques)
+    * [Self Critique](https://github.com/naughtyfiddle/cs373-idb/wiki/Crtiques#self-critique)
+    * [Pokemon Project Critique](https://github.com/naughtyfiddle/cs373-idb/wiki/Crtiques#pokemon-project-critique)
