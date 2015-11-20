@@ -23,6 +23,7 @@
     * [Media Queries](https://github.com/naughtyfiddle/cs373-idb/wiki/Front-End#media-queries)
     * [One-Time Binding](https://github.com/naughtyfiddle/cs373-idb/wiki/Front-End#one-time-binding)
     * [Using CSS for Animations](https://github.com/naughtyfiddle/cs373-idb/wiki/Front-End#using-css-for-animations)
+    * [Pokemon Project API](https://github.com/naughtyfiddle/cs373-idb/wiki/Front-End#pokemon-project-api)
 * [Search](https://github.com/naughtyfiddle/cs373-idb/wiki/Search)
 * [Media](https://github.com/naughtyfiddle/cs373-idb/wiki/Media)
 * [Tests](https://github.com/naughtyfiddle/cs373-idb/wiki/Tests)
