@@ -26,3 +26,4 @@ There are three key advantages to CSS animations over traditional script-driven 
 3. Letting the browser control the animation sequence lets the browser optimize performance and efficiency by, for example, reducing the update frequency of animations running in tabs that aren't currently visible.
 
 ##Pokemon Project API
+We were able to implement the API from the pokemon project. So far, we were able to compile a list of pokemon. It does this really cool thing where it lists every pokemon from all the generations, but because the list is so long, we have to add in a scroll.
