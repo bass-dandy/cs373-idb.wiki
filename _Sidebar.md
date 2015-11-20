@@ -25,6 +25,8 @@
     * [Using CSS for Animations](https://github.com/naughtyfiddle/cs373-idb/wiki/Front-End#using-css-for-animations)
     * [Pokemon Project API](https://github.com/naughtyfiddle/cs373-idb/wiki/Front-End#pokemon-project-api)
 * [Search](https://github.com/naughtyfiddle/cs373-idb/wiki/Search)
+    * [What we do](https://github.com/naughtyfiddle/cs373-idb/wiki/Search#what-we-do)
+    * [How we do it](https://github.com/naughtyfiddle/cs373-idb/wiki/Search#how-we-do-it)
 * [Media](https://github.com/naughtyfiddle/cs373-idb/wiki/Media)
 * [Tests](https://github.com/naughtyfiddle/cs373-idb/wiki/Tests)
     * [Phase 1 Testing](https://github.com/naughtyfiddle/cs373-idb/wiki/Tests#phase-1-testing)
