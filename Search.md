@@ -1,7 +1,9 @@
 #Search
 
 ##What to do
-Our search function is done very simply. We were able to add a simple search bar that we put on the top of the page, and by typing a query in, we return back any relevant information that applies to the query. The user can do a search by either pressing enter or clicking on the search icon. 
+Searching for information using our search bar is very easy. The search bar is located at an easily accessed on the navigation bar located at the top. To use our search bar, just type a query into the search bar and click the search icon or hit enter. Users can search for information relating to an artist, a release, or a label.
 
 ##How we do it
-Our search engine looks at our artist model, our release model, and our label model and returns the results according to the search. Our search is not case sensitive, so we are able to return results despite varying capitalizations. Our search function also implements regular expressions, which will allows for queries to be more flexible. We also use Marshmallow so that searches could done in terms of schemas.
+Our search function is done very simply. We were able to add a simple search function to our website by using html to add a search box and icon on the navigation bar. After entering a query, we search our artist model, our release model, and our label model and return results according to the input of the search box.
+
+We were able to make searching more flexible by making the search box case insensitive, so results would be able to output artists, releases, and labels despite differences in capitalization. We also use regular expressions in our search bar so that we can return several relevant results, rather than searching for an identical key. We also use Marshmallow so that searches could done in terms of schemas.
