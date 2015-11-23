@@ -35,5 +35,5 @@ Our [Presentation](https://speakerdeck.com/kaelenhaag/music-mecca-presentations-
 * Major responsibilities: Documentation, reporting, frontend and backend 
 
 ##Stats
-* Total issues: 26
-* Unit tests: 21
+* Total issues: 96
+* Unit tests: 13
