@@ -8,4 +8,4 @@ Our search function is done very simply. We were able to add a simple search fun
 
 We were able to make searching more flexible by making the search box case insensitive, so results would be able to output artists, releases, and labels despite differences in capitalization. We also use regular expressions in our search bar so that we can return several relevant results, rather than doing an explicit search for an identical key. We also use Marshmallow so that searches could done in terms of schemas.
 
-We also implemented the drop-down list by searching for possible results by comparing what the user has typed in the search box so far with any matching artist, release, or label.
+We also implemented the drop-down list by searching for possible results by comparing possible results  with what the user has typed in the search box so far. This drop-down list is also organized by artists, labels, and releases to make the list more organized.
