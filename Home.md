@@ -1,6 +1,7 @@
 #Welcome to the Music Mecca wiki!
 ##Our website
 Visit our website us at [downing.club](http://downing.club/)
+Our [Presentation](https://speakerdeck.com/kaelenhaag/music-mecca-presentations-updated)
 ##Meet the Mutants!
 ###Kevin Chi
 * EID: hc22263
