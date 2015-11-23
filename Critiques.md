@@ -12,7 +12,6 @@ One off the things we found puzzling was the scarcity of sources that were avail
 In the future, we would like to optimize our search engine by sorting results by relevancy. This can be done by machine learning, where we would implement a reward system that rewarded pages with more clicks, pushing them towards the top of the list that we would display. That way, more popular links would be easier to access than obscure ones when the user does a search.
 
 ##Pokemaster Project Critique
--full width
 One of the really interesting things about their website was how the pages were in a full width format. This was something we did not do so it was cool to see it. Their information was simple and clean so it was also easier to understand.
 
 We felt that the way they listed their data was dull. They could stylize things better and make things more aesthetically pleasing. Their website also feels quite slow; the way their pages loaded seemed to slow down their website. Also, when we were using their API, we were excited to do some cool stuff, but was disappointed to find out data was lacking.
